@@ -1,0 +1,175 @@
+.intro {
+    text-align: center;
+    background-image: url('images.jfif') no-repeat center center;
+    background-repeat: no-repeat;
+    padding: 90px 250px;
+}
+
+.intro h3 {
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    color: #CC8017;
+}
+
+.intro h1 {
+    font-size: 80px;
+    line-height: 0.4;
+}
+
+.intro p {
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    color: #82776C;
+    background: none;
+}
+
+.btn {
+    border-radius: 7px;
+    margin-top: 30px;
+    padding: 15px 30px;
+    border: none;
+    background-color: #E69419;
+}
+
+
+.btn1 {
+    background: none;
+    border: none;
+}
+
+.cards{
+    display: flex;
+    height: 90vh;
+    gap: 30px;
+    padding: 30px;
+}
+
+.card{
+    border-radius: 10px;
+    border: 3px solid gray;
+    background-color: #221E1C;
+}
+
+.card h3{
+    margin: 0;
+}
+
+.card p{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #82776C;
+    line-height: 1.5;
+    padding: 0 20px 0 20px;
+}
+
+.card img{
+    width: 350px;
+}
+
+.title{
+    display: flex;
+    align-items: center;
+    gap: 90px;
+    padding: 20px;
+}
+
+
+.title span{
+    color: #E69419;
+}
+
+
+.story {
+    background-color: #221E1C;
+    text-align: center;
+    padding: 60px 140px;
+    border-bottom: 2px solid gray;
+    margin-top: 80px;
+}
+
+.story h4 {
+    font-family: Arial, sans-serif;
+    color: #CC8017;
+    font-size: 17px;
+}
+
+.story h1 {
+    font-size: 50px;
+}
+
+.story p {
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    color: #82776C;
+}
+
+.stats {
+    display: flex;
+    gap: 200px;
+    justify-content: center;
+}
+
+
+.stat h5 {
+    font-size: 40px;
+    margin: 0;
+    line-height: 0.9;
+    margin-top: 50px;
+    color: #E69419;
+}
+
+.columns {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 150px;
+    padding: 40px;
+    padding-top: 30px;
+    padding-right: 60px;
+    border-bottom: 2px solid gray;
+}
+
+.left h3 {
+    font-size: 25px;
+}
+
+.left p {
+    color: #82776C;
+    background: none;
+}
+
+.mid h2 {
+    color: #CC8017;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 0.9;
+}
+
+.right h2 {
+    color: #CC8017;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.8;
+    background: none;
+}
+
+.mid p {
+    color: #82776C;
+    line-height: 1.2;
+    background: none;
+}
+
+.right p {
+    color: #82776C;
+    line-height: 1.4;
+    background: none;
+}
+
+.footer {
+    color: #82776C;
+    text-align: center;
+    font-size: 12px;
+    padding: 30px;
+    background: none;
+}
